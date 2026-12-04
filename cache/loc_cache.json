@@ -86,7 +86,7 @@
       "deletions": 50
     },
     "Supporterino/Supporterino": {
-      "total_commits": 856,
+      "total_commits": 857,
       "my_commits": 40,
       "additions": 168,
       "deletions": 74
@@ -140,10 +140,10 @@
       "deletions": 16842
     },
     "Supporterino/TypeScript-Home-Automation": {
-      "total_commits": 362,
-      "my_commits": 310,
-      "additions": 327543,
-      "deletions": 148224
+      "total_commits": 426,
+      "my_commits": 374,
+      "additions": 336242,
+      "deletions": 149060
     },
     "Supporterino/Shelly-Manager": {
       "total_commits": 89,
@@ -212,10 +212,10 @@
       "deletions": 1614
     },
     "Supporterino/Loomwright": {
-      "total_commits": 554,
-      "my_commits": 554,
-      "additions": 235373,
-      "deletions": 16268
+      "total_commits": 595,
+      "my_commits": 595,
+      "additions": 245033,
+      "deletions": 16818
     }
   }
 }
