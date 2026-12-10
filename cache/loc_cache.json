@@ -86,7 +86,7 @@
       "deletions": 50
     },
     "Supporterino/Supporterino": {
-      "total_commits": 862,
+      "total_commits": 863,
       "my_commits": 40,
       "additions": 168,
       "deletions": 74
@@ -212,10 +212,16 @@
       "deletions": 1614
     },
     "Supporterino/Loomwright": {
-      "total_commits": 595,
-      "my_commits": 595,
-      "additions": 245033,
-      "deletions": 16818
+      "total_commits": 623,
+      "my_commits": 623,
+      "additions": 264122,
+      "deletions": 28288
+    },
+    "Supporterino/tarn": {
+      "total_commits": 41,
+      "my_commits": 41,
+      "additions": 64190,
+      "deletions": 628
     }
   }
 }
