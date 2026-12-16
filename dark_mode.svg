@@ -100,8 +100,8 @@ pad {opacity: 0.1;}
 <tspan x="850" y="560" class="cc">. </tspan><tspan class="key">LinkedIn</tspan>:<tspan class="cc"> ................................... </tspan><a href="https://www.linkedin.com/in/lars-roth-08a256298/" target="_blank"><tspan class="value">in/lars-roth</tspan></a>
 <tspan x="850" y="590">- GitHub Stats</tspan> -—————————————————————————————————————————-—-
 <tspan x="850" y="620" class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> ..... </tspan><tspan class="value">33</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value">37</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> ............. </tspan><tspan class="value">0</tspan>
-<tspan x="850" y="650" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">3,021</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">19</tspan>
-<tspan x="850" y="680" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">48,823,810</tspan> ( <tspan class="addColor">52,352,398</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">3,528,588</tspan><tspan class="delColor">--</tspan> )
+<tspan x="850" y="650" class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> .................. </tspan><tspan class="value">3,063</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> ........ </tspan><tspan class="value">19</tspan>
+<tspan x="850" y="680" class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> ... </tspan><tspan class="value">48,839,116</tspan> ( <tspan class="addColor">52,368,037</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor">3,528,921</tspan><tspan class="delColor">--</tspan> )
 <tspan x="850" y="710">----—————————————————————————————————————————————————————-—-</tspan>
 </text>
 </svg>
