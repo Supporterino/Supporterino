@@ -86,7 +86,7 @@
       "deletions": 50
     },
     "Supporterino/Supporterino": {
-      "total_commits": 870,
+      "total_commits": 871,
       "my_commits": 40,
       "additions": 168,
       "deletions": 74
@@ -218,10 +218,10 @@
       "deletions": 30687
     },
     "Supporterino/tarn": {
-      "total_commits": 114,
-      "my_commits": 114,
-      "additions": 96567,
-      "deletions": 1138
+      "total_commits": 173,
+      "my_commits": 173,
+      "additions": 118320,
+      "deletions": 6102
     }
   }
 }
